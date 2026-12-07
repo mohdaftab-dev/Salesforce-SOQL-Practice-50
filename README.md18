@@ -1,0 +1,49 @@
+# Salesforce SOQL Practice – 50 Questions
+
+## About Me
+
+I am learning Salesforce Development and strengthening my skills in SOQL, Apex, and Salesforce platform fundamentals.
+
+This repository showcases my hands-on SOQL practice through 50 interview-style questions.
+
+## Topics Covered
+
+| Section | Topics | Questions |
+|---|---|---|
+| 01 | Basic SOQL | 1–20 |
+| 02 | Relationship Queries | 21–30 |
+| 03 | Aggregate SOQL | 31–40 |
+| 04 | Semi-Joins and Anti-Joins | 41–50 |
+
+## Skills Practised
+
+- SOQL Query Writing
+- Filtering and Sorting Records
+- Parent-to-Child Relationships
+- Child-to-Parent Relationships
+- Aggregate Functions
+- GROUP BY and HAVING
+- Semi-Joins and Anti-Joins
+- Date Literals
+- Multiple Query Conditions
+
+## Tools
+
+- Salesforce Developer Edition
+- Salesforce Developer Console
+- SOQL Query Editor
+
+## Learning Objective
+
+To develop a strong understanding of SOQL and apply it effectively in Apex Triggers, Handler Classes, and real-world Salesforce development projects.
+
+## Progress
+
+- [ ] Completed 50 SOQL interview-style practice questions
+- [ ] Organize and document all 50 queries
+- [ ] Execute queries in Salesforce Developer Org
+- [ ] Practise advanced SOQL scenarios
+
+---
+
+**Learning Salesforce one query at a time.**
